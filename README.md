@@ -8,7 +8,7 @@ But why are you here, I'm shocked anyone else cares about up to date UV index nu
 
 ## How it works
 
-Niwa's free API publishes UVI readings as forcast online. Live data is reported as a chart image, with a line such as `At 17:30(NZDT) UVI = 1.8` at the top. To use as little data as possible, the app reads only that line:
+Niwa's free API publishes UVI readings as forcast only. Live data is reported as a chart image, with a line such as `At 17:30(NZDT) UVI = 1.8` at the top. To use as little data as possible, the app reads only that line:
 It separates rows 24–36 into glyphs and matches each one against small greyscale templates 
 
 ## Build and install
