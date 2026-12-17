@@ -54,7 +54,7 @@ Most decoder tests read real NIWA chart images from `app/src/test/resources/imag
 
 ## Data source and terms
 
-The UV data comes from NIWA, now part of Earth Sciences New Zealand. NIWA states the data is **for personal use only**, and must not be repackaged or sold. This project contains no NIWA readings or chart images. The only exception is the glyph templates: small greyscale shapes of the digits, cut from the chart's text font. The app fetches the public image on the user's own phone, for their own use. Respect NIWA's terms if you use or adapt it.
+The UV data comes from NIWA, now part of Earth Sciences New Zealand. NIWA states the data is **for personal use only**, and must not be repackaged or sold. This project contains no NIWA readings or chart images. The app fetches the public image on the user's own phone, for their own use. Respect NIWA's terms if you use or adapt it.
 
 This project is not affiliated with or endorsed by NIWA or Earth Sciences New Zealand.
 

@@ -16,10 +16,10 @@
 
     <!-- Settings screen: no action bar; the activity handles the system bar insets itself. -->
     <style name="Theme.UVIndex.Settings" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">#6B49C8</item>
-        <item name="colorPrimaryVariant">#4E3496</item>
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
         <item name="colorOnPrimary">#FFFFFF</item>
-        <item name="colorSecondary">#6B49C8</item>
+        <item name="colorSecondary">#1565C0</item>
         <item name="colorOnSecondary">#FFFFFF</item>
     </style>
 </resources>
