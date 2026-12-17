@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin compiler session data, IDE settings
+.kotlin
+/.idea/
+
+# NIWA chart images used by the unit tests: NIWA's data is for personal use only, so they stay local.
+/app/src/test/resources/images/

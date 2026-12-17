@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">UV Index</string>
+    <string name="widget_description">Latest measured UV index from a NIWA station, coloured by UV category. Tap for settings.</string>
+    <string name="settings_label">UV Index settings</string>
+    <string name="settings_title">UV Index widget</string>
+    <string name="settings_station">Station</string>
+    <string name="settings_station_hint">NIWA UV measuring site this widget shows</string>
+    <string name="settings_interval">Check for new readings every</string>
+    <string name="settings_interval_note">Applies to all UV Index widgets. Android allows background checks at most every 15 minutes. There are no checks overnight (21:00–06:00), when no readings are published.</string>
+    <string name="settings_save">Save</string>
+</resources>
