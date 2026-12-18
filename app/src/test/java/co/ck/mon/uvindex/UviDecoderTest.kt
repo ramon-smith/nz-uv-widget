@@ -21,6 +21,11 @@ class UviDecoderTest {
     @Test fun christchurch() = assertEquals(LineResult.Reading(17, 30, 3.3, UvCategory.MODERATE), read("christchurch_20261217_1730.png"))
     @Test fun lauder() = assertEquals(LineResult.Reading(17, 30, 4.0, UvCategory.MODERATE), read("lauder_20261217_1730.png"))
     @Test fun invercargill() = assertEquals(LineResult.Reading(17, 30, 3.5, UvCategory.MODERATE), read("invercargill_20261217_1730.png"))
+    // 18 Dec 14:30: a red 8 (Very High) the Mac app first read as 3, and the first real 6.
+    @Test fun leighVeryHigh() = assertEquals(LineResult.Reading(14, 30, 8.1, UvCategory.VERY_HIGH), read("leigh_20261218_1430.png"))
+    @Test fun lauderSix() = assertEquals(LineResult.Reading(14, 30, 6.3, UvCategory.HIGH), read("lauder_20261218_1430.png"))
+    @Test fun christchurch1430() = assertEquals(LineResult.Reading(14, 30, 4.0, UvCategory.MODERATE), read("christchurch_20261218_1430.png"))
+    @Test fun invercargill1400() = assertEquals(LineResult.Reading(14, 0, 4.0, UvCategory.MODERATE), read("invercargill_20261218_1430.png"))
     @Test fun paraparaumuHasNoReading() = assertEquals(LineResult.NoReading, read("paraparaumu_20261217_1730.png"))
 
     @Test fun rangeResponseDecodesLikeWholeFile() {

@@ -192,20 +192,10 @@ object UviLineReader {
     private class Match(val label: Char?, val score: Float, val second: Char?, val secondScore: Float)
 
     private val templates: List<Template> by lazy {
-        val list = GLYPH_TEMPLATE_DATA.map { (label, w, csv) ->
+        GLYPH_TEMPLATE_DATA.map { (label, w, csv) ->
             val v = csv.split(',').map { it.toFloat() }
             Template(label, Array(ROWS) { y -> FloatArray(w) { x -> v[y * w + x] } })
-        }.toMutableList()
-        if (list.none { it.label == '6' }) {
-            // No real "6" captured yet: use a "9" turned 180° within the digit rows 0–10.
-            list.filter { it.label == '9' }.forEach { nine ->
-                val w = nine.cov[0].size
-                list += Template('6', Array(ROWS) { y ->
-                    if (y <= 10) FloatArray(w) { x -> nine.cov[10 - y][w - 1 - x] } else nine.cov[y].copyOf()
-                })
-            }
         }
-        list
     }
 
     fun read(rows: Array<IntArray>): LineResult {
